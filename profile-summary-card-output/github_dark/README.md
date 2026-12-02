@@ -52,13 +52,3 @@
 ```
 
     
-
----
-
-![](./4-productive-time.svg)
-
-```
-![](https://raw.githubusercontent.com/Narden91/Narden91/main/profile-summary-card-output/github_dark/4-productive-time.svg)
-```
-
-    
